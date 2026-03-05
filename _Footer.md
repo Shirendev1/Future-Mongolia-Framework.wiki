@@ -1,0 +1,1 @@
+Example regional industries
