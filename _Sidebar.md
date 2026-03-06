@@ -1,14 +1,3 @@
-### Future Mongolia Framework
-
-- [[Home]]
-
-### Framework Sections
-- [[Circular Economy]]
-- [[Mongolia Circular Map]]
-- [[Regional Development]]
-
-### System Model
-- [[Future Mongolia System]]
-
-### Resources
-- [[Map of Mongolia]]
+- [[Circular Economy in Mongolia]]
+- [[Mongolia Circular Economy Map]]
+- [[Regional Development Concepts]]
