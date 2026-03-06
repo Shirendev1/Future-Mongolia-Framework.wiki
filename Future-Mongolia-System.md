@@ -23,3 +23,6 @@ Development of digital platforms, open data systems, and knowledge networks to s
 6. Regional Development  
 Balanced regional growth based on the strengths and resources of Mongolia’s 21 provinces.
 
+## System Diagram
+
+![Future Mongolia System](image-name.png)
