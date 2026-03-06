@@ -52,6 +52,5 @@ Examples of how circular economy industries could be distributed across Mongolia
 	•	Uvurkhangai — tourism and traditional industries
 
 
-![Mongolia Map](https://simplemaps.com/static/svg/country/mn/mongolia.svg)
-![Mongolia Physical Map](https://www.burningcompass.com/countries/mongolia/mongolia-map.html)
+
 
