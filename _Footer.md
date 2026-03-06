@@ -52,5 +52,5 @@ Examples of how circular economy industries could be distributed across Mongolia
 	•	Uvurkhangai — tourism and traditional industries
 
 
-
+The diagram below illustrates how the core systems interact to create a balanced and resilient national development model for Mongolia.
 
