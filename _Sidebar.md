@@ -2,4 +2,4 @@
 - [[Mongolia Circular Economy Map]]
 - [[Regional Development Concepts]]
 - [[Future Mongolia System]]
--[[Digital & Knowledge Infrastructure]]
+- [[Digital & Knowledge Infrastructure]]
