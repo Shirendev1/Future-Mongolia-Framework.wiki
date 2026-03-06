@@ -41,3 +41,5 @@ The framework looks toward a 30–50 year development horizon, exploring how Mon
 
 This project is an open conceptual exploration intended to encourage discussion and innovative thinking about Mongolia's future.
 
+## Map of Mongolia
+![mn](https://github.com/user-attachments/assets/b8bcab9b-6b33-480b-b261-9c6df70f9f0b)
