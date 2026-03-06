@@ -1,3 +1,4 @@
 - [[Circular Economy in Mongolia]]
 - [[Mongolia Circular Economy Map]]
 - [[Regional Development Concepts]]
+- [[Future Mongolia System]]
