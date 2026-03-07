@@ -27,5 +27,11 @@ Key Areas
 
 Role in the Future Mongolia System
 
+Related Project:
+
+Future Thinking: Digital Infrastructure for Mongolia
+
+https://github.com/Shirendev1/future-thinking-digital-infrastructure
+
 Digital and knowledge infrastructure supports all other systems in the framework by enabling data-driven decision making, innovation, and efficient governance.
 
